@@ -10,6 +10,10 @@ Følgende må gjøres for å teste siste versjon av utvidelsen for Chrome. Det v
 
 Det kan du lese om [her](https://github.com/RosenborgSupporterSoftware/RUSK/blob/master/README.md)!
 
+## Er det farlig?
+
+Chrome-utvidelsen er enda enkere å disable og avinstallere enn det er å installere den, så om noe gjør den trasig å bruke så er det bare å stoppe testingen. Da setter vi selvsagt stor pris på å få vite hva som var problematisk med den. 
+
 ## Laste ned siste release
 
 Gå til følgende link:
