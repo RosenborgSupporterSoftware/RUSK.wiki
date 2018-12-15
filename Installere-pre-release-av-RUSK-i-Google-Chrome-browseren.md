@@ -37,7 +37,7 @@ Ja, dette er en alpha. Når vi begynner å nærme oss kvalitet, skal vi sørge f
 
 ## Hva med Trolls-Be-Gone-scriptet?
 
-Funksjonaliteten i Trolls-Be-Gone er lagt inn i RUSK, og det vil by på trøbbel (rot) om du bruker begge samtidig. Skru derfor av Trolls-Be-Gone i TamperMonkey.
+Funksjonaliteten i Trolls-Be-Gone er lagt inn i RUSK, og det vil by på trøbbel (rot) om du bruker begge samtidig. Skru derfor av Trolls-Be-Gone i TamperMonkey. Trollene må markeres på nytt siden innstillingene ikke er delt, men forhåpentligvis har du ikke flere titalls med troll i listen din.
 
 ## Ok, hva gjør jeg nå?
 
