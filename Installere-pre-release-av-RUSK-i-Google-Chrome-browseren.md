@@ -6,6 +6,10 @@ Så hyggelig at du er interessert i å hjelpe oss med å teste RUSK! Det er allt
 
 Følgende må gjøres for å teste siste versjon av utvidelsen for Chrome. Det vil om ikke lenge bli mulig å bruke RUSK også i Firefox.
 
+## Hva gjør denne utvidelsen?
+
+Det kan du lese om [her](https://github.com/RosenborgSupporterSoftware/RUSK/blob/master/README.md)!
+
 ## Laste ned siste release
 
 Gå til følgende link:
