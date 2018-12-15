@@ -35,6 +35,10 @@ Bruk drag'n'drop fra Explorer, Finder e.l. for å dra og slippe .crx-fila du las
 
 Ja, dette er en alpha. Når vi begynner å nærme oss kvalitet, skal vi sørge for at RUSK dukker opp i Chrome web store, så alle kan installere den med noen få klikk. Den veien vil den også automatisk oppdateres. Når man installerer en pre-release som her vil man måtte legge inn nye versjoner manuelt.
 
+## Hva med Trolls-Be-Gone-scriptet?
+
+Funksjonaliteten i Trolls-Be-Gone er lagt inn i RUSK, og det vil by på trøbbel (rot) om du bruker begge samtidig. Skru derfor av Trolls-Be-Gone i TamperMonkey.
+
 ## Ok, hva gjør jeg nå?
 
 Først og fremst setter vi pris på feedback. Når RUSK er klar for release vil den få en egen tråd på RBKweb. Men for utvikling, feature requests, feilmeldinger o.l. skjer det i all hovedsak to steder:
