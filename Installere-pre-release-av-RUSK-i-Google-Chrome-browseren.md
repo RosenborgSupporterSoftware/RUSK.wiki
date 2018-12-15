@@ -10,7 +10,7 @@ Følgende må gjøres for å teste siste versjon av utvidelsen for Chrome. Det v
 
 Det kan du lese om [her](https://github.com/RosenborgSupporterSoftware/RUSK/blob/master/README.md)!
 
-For å se funksjonalitetn i praksis, så er gode eksempel-tråder å bla i f.eks. de siste sidene av [Leipzig - Rosenborg](http://www.rbkweb.no/forum/viewtopic.php?t=8435&start=250) og f.eks. [Musikk](http://www.rbkweb.no/forum/viewtopic.php?t=2456&start=2525)-tråden.
+For å se funksjonaliteten i praksis, så er gode eksempel-tråder å bla i f.eks. de siste sidene av [Leipzig - Rosenborg](http://www.rbkweb.no/forum/viewtopic.php?t=8435&start=250) og f.eks. [Musikk](http://www.rbkweb.no/forum/viewtopic.php?t=2456&start=2525)-tråden.
 
 ## Er det farlig?
 
