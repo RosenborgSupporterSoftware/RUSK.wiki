@@ -16,26 +16,12 @@ For å se funksjonaliteten i praksis, så er gode eksempel-tråder å bla i f.e
 
 Chrome-utvidelsen er enda enkere å disable og avinstallere enn det er å installere den, så om noe gjør den trasig å bruke så er det bare å stoppe testingen. Da setter vi selvsagt stor pris på å få vite hva som var problematisk med den. 
 
-## Laste ned siste release
+## Installere RUSK
 
 Gå til følgende link:
-[RUSK releases](https://github.com/RosenborgSupporterSoftware/RUSK/releases)
+[RBKweb Ultimate Survival Kit](https://chrome.google.com/webstore/detail/rbkweb-ultimate-survival/cbacnmeibpjjloadmiednkfdhbejfeha)
 
-Her finner du en seksjon som heter *Assets*. Under denne finner du kilekode, samt en fil med etternavn `.crx`. Last denne ned til din datamaskin.
-
-## Åpne "Utvidelser"-siden i Chrome
-
-Dette er i menyen oppe til høyre hjørne i Chrome. Når man ikke har oppdatert på en stund ser den ut som en pil som peker oppover, ellers tre prikker eller noe. Så velger man "Flere verktøy" i menyen, og til slutt "Utvidelser".
-
-![Utvidelser-menyen](https://i.imgur.com/jmKIJUq.png)
-
-## Dra .crx-fila inn i denne siden
-
-Bruk drag'n'drop fra Explorer, Finder e.l. for å dra og slippe .crx-fila du lastet ned inn i Utvidelser-vinduet. RUSK bør da dukke opp i lista over utvidelser og spørre deg om tillatelser for alle URLene tilknyttet RBKweb. Gi tillatelser (vi får ikke noe skummel info fra brukere, vi bare trenger tilgang til å forbedre HTML/CSS/javascript på RBKweb litt), så skal du være klar for ditt nye liv!
-
-## Men... dette suger jo!
-
-Ja, dette er en alpha. Når vi begynner å nærme oss kvalitet, skal vi sørge for at RUSK dukker opp i Chrome web store, så alle kan installere den med noen få klikk. Den veien vil den også automatisk oppdateres. Når man installerer en pre-release som her vil man måtte legge inn nye versjoner manuelt.
+Her kan du bare trykke "Legg til i Chrome", "Add to Chrome" eller hva det står.
 
 ## Hva med Trolls-Be-Gone-scriptet?
 
