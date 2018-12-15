@@ -32,6 +32,7 @@ Ja, dette er en alpha. Når vi begynner å nærme oss kvalitet, skal vi sørge f
 Først og fremst setter vi pris på feedback. Når RUSK er klar for release vil den få en egen tråd på RBKweb. Men for utvikling, feature requests, feilmeldinger o.l. skjer det i all hovedsak to steder:
 
 [GitHub issues for RUSK](https://github.com/RosenborgSupporterSoftware/RUSK/issues) - her rapporteres og trackes feil og mangler.
+
 [Gitter chat for RUSK](https://gitter.im/RosenborgSupporterSoftware/RUSK) - chatrom hvor vi diskuterer videre utvikling og denslags.
 
 Vi setter stor pris på all hjelp med å gjøre RUSK bedre - uavhengig av om det er snakk om utvikling, testing, feilrapportering eller hva det måtte være!
