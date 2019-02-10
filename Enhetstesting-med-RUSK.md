@@ -12,7 +12,7 @@ Akkurat nå er det `jest` som benyttes for enhetstesting - sammen med noen ekstr
 
 # Hvordan kjører jeg enhetstestene?
 
-Det finner et par forskjellige måter.
+Det finnes et par forskjellige måter.
 
 ## Fire and forget
 
