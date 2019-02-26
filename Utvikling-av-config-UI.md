@@ -51,3 +51,7 @@ Pdd. er min metode for å legge inn ny utgave i RUSK:
 1. Slett dist\assets\*
 2. Kjør `ember deploy production` i configUI-mappa.
 3. Sjekk inn endringer i dist\ i git.
+
+# Automatisering av Ember-bygg
+
+Pr. nå må noen kjøre en `ember deploy production` for å få bygget noe inn i dist, som så kan pakkes sammen til ny versjon av RUSK. Når vi en vakker dag skal begynne å ta Travis CI litt mer på alvor bør det vurderes å kjøre Ember bygg, testing og deploy som en del av build-scriptet så dette kan skje automatisk.
