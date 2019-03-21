@@ -34,6 +34,18 @@ Dette kompilerer app'en, server den på `localhost:4200`, og rekompilerer / oppd
 
 Det er foreløpig ikke gjort noe for å håndtere meldinger til/fra selve RUSK-utvidelsen når Ember-app er i utviklingsmodus.
 
+# Hvordan gjør man automatisert testing av config UI?
+
+Ember kommer med god støtte for testing, og hver gang man genererer en ny route, et nytt component e.l. blir det også generert en tilhørende enhetstest eller integrasjonstest. Det er en god idé at disse holdes oppdatert og faktisk tester den forventede oppførselen til config-applikasjonen, så vi kan avdekke det om noe skulle slutte å fungere.
+
+For å kjøre testene fra cli:
+`ember test`
+
+For å åpne et browser-vindu og kontinuerlig kjøre testene ved endringer:
+`ember test --server`
+
+Man kan også se status på tester kontinuerlig om man er i utviklingsmodus (med `ember s`) og går til url `http://localhost:4200/tests`.
+
 # Jeg har gjort endringer på Ember-app - hvordan får jeg dette inn i RUSK?
 
 Det er satt opp et ember deploy-script for å bygge Ember-applikasjonen og stappe den inn i RUSK. Denne tar to former.
